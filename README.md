@@ -34,9 +34,23 @@ I build AI software from the inside out: agent loops, model clients and context 
       <sub>A neural-network library written from scratch in NumPy, trained to classify chess positions as check, checkmate or neither: 96.7% test accuracy over 3 seeds with a 1M-parameter MLP. Team of 2; I built the data pipeline, the optional GPU backend and the experiment campaign, including a random-search versus genetic-algorithm hyperparameter search.</sub>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gabin-Wilson/zappy">
+        <img src="assets/zappy.gif" width="100%" alt="A Zappy game in progress: two teams of bots spread across the map and level up">
+      </a>
+      <br>
+      <b><a href="https://github.com/Gabin-Wilson/zappy">Zappy</a></b> · networked AI game
+      <br>
+      <sub>Teams of autonomous bots compete on a toroidal map, gathering resources and levelling up through group rituals: C++20 server, SFML viewer and Python bots, all over TCP. Team of 6; I built the server: a single-threaded <code>poll()</code> event loop, the bot and viewer protocols, game rules and timing.</sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <b>More projects soon</b>
+      <br>
+      <sub>Reinforcement learning, web backend.</sub>
+    </td>
+  </tr>
 </table>
-
-More projects soon: reinforcement learning, network servers.
 
 ## Experience
 
