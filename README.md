@@ -11,7 +11,7 @@ I build AI software from the inside out: agent loops, model clients and context 
 
 ## Featured
 
-<!-- To add a project: copy the SensAI <td> block over the "soon" cell, then add a new <tr> with two cells for the next pair. -->
+<!-- To add a project: add a new <tr> with two <td> cells copied from the ones below. -->
 
 <table>
   <tr>
@@ -24,13 +24,19 @@ I build AI software from the inside out: agent loops, model clients and context 
       <br>
       <sub>An LLM agent that answers business questions by querying a company database through MCP tools, checks its figures against the data and asks for confirmation before any write. Runs fully local on Ollama. Team of 4; I led the core: the event-driven engine and agent loop, the Ollama client, the CLI, context compression and agent profiles.</sub>
     </td>
-    <td width="50%" align="center" valign="middle">
-      <b>More projects soon</b>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gabin-Wilson/mytorch">
+        <img src="assets/mytorch.gif" width="100%" alt="mytorch demo: four moves played on the board, the network detects the checkmate">
+      </a>
       <br>
-      <sub>Neural networks, reinforcement learning, network servers.</sub>
+      <b><a href="https://github.com/Gabin-Wilson/mytorch">mytorch</a></b> · neural network in NumPy
+      <br>
+      <sub>A neural-network library written from scratch in NumPy, trained to classify chess positions as check, checkmate or neither: 96.7% test accuracy over 3 seeds with a 1M-parameter MLP. Team of 2; I built the data pipeline, the optional GPU backend and the experiment campaign, including a random-search versus genetic-algorithm hyperparameter search.</sub>
     </td>
   </tr>
 </table>
+
+More projects soon: reinforcement learning, network servers.
 
 ## Experience
 
