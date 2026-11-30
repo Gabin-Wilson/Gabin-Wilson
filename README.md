@@ -3,7 +3,11 @@
   <img src="assets/header-light.svg" width="100%" alt="Gabin Wilson — AI engineering student at Epitech Lille, class of 2027">
 </picture>
 
-I build LLM agents and train models without hiding behind frameworks, and I have spent two internships building AI tools for a company.
+I build AI software from the inside out: agent loops, model clients and context management written by hand rather than pulled from a framework, plus training code in PyTorch. It sits on a systems background from Epitech — network servers, concurrency and IPC in C and C++ — and a chess engine in Rust on the side.
+
+- **Currently:** part-time AI intern at ACI Industries, building an internal assistant that runs entirely on the company's own server
+- **Open to:** a full-time AI engineering internship, March 29 → end of July 2027, in Lille, Paris or remote
+- **After that:** a fourth year abroad at UCLA Extension, Los Angeles (2027–2028)
 
 ## Featured
 
@@ -18,14 +22,12 @@ I build LLM agents and train models without hiding behind frameworks, and I have
       <br>
       <b><a href="https://github.com/Gabin-Wilson/sensai">SensAI</a></b> · local BI copilot
       <br>
-      An LLM agent that answers business questions from a company database through MCP tools, verifies its figures and asks before any write. Runs locally on Ollama.
-      <br>
-      Team of 4 — I led the core: engine and agent loop, Ollama client, CLI, context compression.
+      <sub>An LLM agent that answers business questions by querying a company database through MCP tools, checks its figures against the data and asks for confirmation before any write. Runs fully local on Ollama. Team of 4; I led the core: the event-driven engine and agent loop, the Ollama client, the CLI, context compression and agent profiles.</sub>
     </td>
     <td width="50%" align="center" valign="middle">
       <b>More projects soon</b>
       <br>
-      Neural networks, reinforcement learning, network servers.
+      <sub>Neural networks, reinforcement learning, network servers.</sub>
     </td>
   </tr>
 </table>
@@ -50,5 +52,3 @@ French (native) · English (TOEIC 780)
 ## Contact
 
 [gabin.wilson.pro@gmail.com](mailto:gabin.wilson.pro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabin-wilson-1279aa34b)
-
-Looking for a full-time internship in AI engineering, March 29 → end of July 2027, in Lille, Paris or remote.
