@@ -5,11 +5,6 @@
 
 I build LLM agents and train models without hiding behind frameworks, and I have spent two internships building AI tools for a company.
 
-[gabin.wilson.pro@gmail.com](mailto:gabin.wilson.pro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabin-wilson-1279aa34b)
-
-> [!NOTE]
-> **Looking for a full-time internship, March 29 → end of July 2027** — AI engineering, in Lille, Paris or remote.
-
 ## Featured
 
 <!-- To add a project: copy the SensAI <td> block over the "soon" cell, then add a new <tr> with two cells for the next pair. -->
@@ -46,3 +41,13 @@ I build LLM agents and train models without hiding behind frameworks, and I have
 | **AI** | `Python` `PyTorch` `NumPy` `Ollama` `local LLMs` `MCP` `agent loops` |
 | **Backend & web** | `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker` |
 | **Systems** | `C` `C++` `Rust (learning)` `sockets, threads, IPC` `Linux` |
+
+## Languages
+
+French (native) · English (TOEIC 780)
+
+## Contact
+
+[gabin.wilson.pro@gmail.com](mailto:gabin.wilson.pro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabin-wilson-1279aa34b)
+
+Looking for a full-time internship in AI engineering, March 29 → end of July 2027, in Lille, Paris or remote.
