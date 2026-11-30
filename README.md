@@ -1,27 +1,32 @@
 # Gabin Wilson
 
-AI-focused software engineering student at **Epitech Lille** (class of 2027). I build LLM agents and train models without hiding behind frameworks, and I have spent two internships building AI tools for a company. I keep a foot in systems work too: network servers in C++, a chess engine in Rust.
+AI-focused software engineering student at **Epitech Lille** (class of 2027). I build LLM agents and train models without hiding behind frameworks, and I have spent two internships building AI tools for a company.
 
 > **Looking for a full-time internship, March 29 → end of July 2027** — AI engineering, in Lille, Paris or remote.
 > [gabin.wilson.pro@gmail.com](mailto:gabin.wilson.pro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabin-wilson-1279aa34b)
 
-## AI projects
+## Featured
 
-<!-- Turn each name into a link once its repo is public: [**SensAI**](https://github.com/Gabin-Wilson/sensai) -->
+<!-- To add a project: copy the SensAI <td> block over the "soon" cell, then add a new <tr> with two cells for the next pair. -->
 
-- **SensAI** — a local LLM agent built without an agent framework: the model runs on Ollama, tools are exposed through hand-written MCP servers, and results are measured with a scored evaluation. Team of 4; I wrote the engine and the agent loop.
-- **mytorch** — a neural-network library written with NumPy only, no deep-learning framework. Team project; I handled the data pipeline, the experiments and the hyperparameter tuning. <!-- Add the result once you can name the task: "96.7% test accuracy on <dataset>" -->
-- **DQN for LunarLander** — a Deep Q-Network agent in PyTorch, evaluated over 5 seeds with ablations and statistical tests. <!-- Say "solo" or "pair project" here, and make the repo's README and report agree -->
-
-## Beyond AI
-
-- **Zappy** — a networked multiplayer game: C++ server, graphical client and coordinated Python bots. I led the server, a single-threaded `poll()`-based design handling both the bot and GUI protocols.
-- **GéoEmploi** — a geolocated job-matching web app on FastAPI, PostgreSQL and React, built by 4 people in two weeks. I owned the backend: API routes and token-based authentication.
-
-## Building now
-
-- **AREA** — an automation platform in the style of IFTTT/Zapier, team of 4. I own the AI part. Due January 2027.
-- **Hunch** — a chess engine in Rust. Bitboards and FEN loading today; a neural-network evaluation is the goal.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/Gabin-Wilson/sensai">
+        <img src="assets/sensai.png" width="100%" alt="SensAI answering a question">
+      </a>
+      <br>
+      <b><a href="https://github.com/Gabin-Wilson/sensai">SensAI</a></b> · local LLM agent
+      <br>
+      <sub>An agent built without an agent framework: the model runs on Ollama, tools are exposed through hand-written MCP servers, and results are measured with a scored evaluation. Team of 4; I wrote the engine and the agent loop.</sub>
+    </td>
+    <td width="50%" align="center" valign="middle">
+      <b>More projects soon</b>
+      <br>
+      <sub>Neural networks, reinforcement learning, network servers.</sub>
+    </td>
+  </tr>
+</table>
 
 ## Experience
 
