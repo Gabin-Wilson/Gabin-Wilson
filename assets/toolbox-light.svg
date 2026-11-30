@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 138" width="880" height="138" role="img" aria-label="Toolbox. Ai: Python, PyTorch, NumPy, Ollama, local LLMs, MCP, agent loops. Backend and Web: FastAPI, PostgreSQL, React, TypeScript, Docker. Systems: C, C++, Rust (learning), sockets · threads · IPC, Linux">
+  <circle cx="5" cy="23.0" r="3" fill="#0969da"/>
+  <text x="18" y="27.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="2.2" fill="#59636e">AI</text>
+  <rect x="178" y="8" width="79" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="217.5" y="27.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">Python</text>
+  <rect x="266" y="8" width="88" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="310.0" y="27.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">PyTorch</text>
+  <rect x="363" y="8" width="71" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="398.5" y="27.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">NumPy</text>
+  <rect x="443" y="8" width="79" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="482.5" y="27.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">Ollama</text>
+  <rect x="531" y="8" width="113" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="587.5" y="27.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">local LLMs</text>
+  <rect x="653" y="8" width="54" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="680.0" y="27.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">MCP</text>
+  <rect x="716" y="8" width="122" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="777.0" y="27.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">agent loops</text>
+  <circle cx="5" cy="69.0" r="3" fill="#0969da"/>
+  <text x="18" y="73.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="2.2" fill="#59636e">BACKEND &amp; WEB</text>
+  <rect x="178" y="54" width="88" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="222.0" y="73.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">FastAPI</text>
+  <rect x="275" y="54" width="113" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="331.5" y="73.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">PostgreSQL</text>
+  <rect x="397" y="54" width="71" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="432.5" y="73.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">React</text>
+  <rect x="477" y="54" width="113" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="533.5" y="73.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">TypeScript</text>
+  <rect x="599" y="54" width="79" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="638.5" y="73.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">Docker</text>
+  <circle cx="5" cy="115.0" r="3" fill="#0969da"/>
+  <text x="18" y="119.5" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="2.2" fill="#59636e">SYSTEMS</text>
+  <rect x="178" y="100" width="37" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="196.5" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">C</text>
+  <rect x="224" y="100" width="54" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="251.0" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">C++</text>
+  <rect x="287" y="100" width="156" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="365.0" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">Rust (learning)</text>
+  <rect x="452" y="100" width="224" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="564.0" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">sockets · threads · IPC</text>
+  <rect x="685" y="100" width="71" height="30" rx="15.0" fill="#f6f8fa" stroke="#d1d9e0"/>
+  <text x="720.5" y="119.8" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="14" fill="#1f2328">Linux</text>
+</svg>

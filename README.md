@@ -18,12 +18,14 @@ I build LLM agents and train models without hiding behind frameworks, and I have
       <br>
       <b><a href="https://github.com/Gabin-Wilson/sensai">SensAI</a></b> · local BI copilot
       <br>
-      <sub>An LLM agent that answers business questions by querying a company database through MCP tools, checks its figures against the data and asks for confirmation before any write. Runs fully local on Ollama. Team of 4; I led the core: the event-driven engine and agent loop, the Ollama client, the CLI, context compression and agent profiles.</sub>
+      An LLM agent that answers business questions from a company database through MCP tools, verifies its figures and asks before any write. Runs locally on Ollama.
+      <br>
+      Team of 4 — I led the core: engine and agent loop, Ollama client, CLI, context compression.
     </td>
     <td width="50%" align="center" valign="middle">
       <b>More projects soon</b>
       <br>
-      <sub>Neural networks, reinforcement learning, network servers.</sub>
+      Neural networks, reinforcement learning, network servers.
     </td>
   </tr>
 </table>
@@ -36,11 +38,10 @@ I build LLM agents and train models without hiding behind frameworks, and I have
 
 ## Toolbox
 
-| | |
-|---|---|
-| **AI** | `Python` `PyTorch` `NumPy` `Ollama` `local LLMs` `MCP` `agent loops` |
-| **Backend & web** | `FastAPI` `PostgreSQL` `React` `TypeScript` `Docker` |
-| **Systems** | `C` `C++` `Rust (learning)` `sockets, threads, IPC` `Linux` |
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/toolbox-dark.svg">
+  <img src="assets/toolbox-light.svg" width="100%" alt="AI: Python, PyTorch, NumPy, Ollama, local LLMs, MCP, agent loops. Backend and web: FastAPI, PostgreSQL, React, TypeScript, Docker. Systems: C, C++, Rust (learning), sockets, threads, IPC, Linux.">
+</picture>
 
 ## Languages
 
