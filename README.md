@@ -7,7 +7,7 @@ I build AI software from the inside out: agent loops, model clients and context 
 
 - **Currently:** part-time AI intern at ACI Industries, building an internal assistant that runs entirely on the company's own server
 - **Open to:** a full-time AI engineering internship, March 29 → end of July 2027, in Lille, Paris or remote
-- **After that:** a fourth year abroad at UCLA Extension, Los Angeles (2027–2028)
+- **After that:** a fourth year abroad (2027–2028)
 
 ## Featured
 
