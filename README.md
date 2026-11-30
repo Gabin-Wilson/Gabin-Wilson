@@ -13,7 +13,7 @@ AI-focused software engineering student at **Epitech Lille** (class of 2027). I 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Gabin-Wilson/sensai">
-        <img src="assets/sensai.png" width="100%" alt="SensAI answering a question">
+        <img src="assets/sensai.gif" width="100%" alt="SensAI answering a question">
       </a>
       <br>
       <b><a href="https://github.com/Gabin-Wilson/sensai">SensAI</a></b> · local BI copilot
