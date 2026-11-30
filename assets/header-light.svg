@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 190" width="880" height="190" role="img" aria-label="Gabin Wilson, AI engineering student at Epitech Lille, class of 2027">
+  <defs>
+    <marker id="arrow" viewBox="0 0 8 8" refX="6" refY="4" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M 1 1 L 7 4 L 1 7" fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round" stroke-linejoin="round"/>
+    </marker>
+  </defs>
+
+  <text x="0" y="82" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="60" font-weight="700" letter-spacing="-1.5" fill="#1f2328">Gabin<tspan font-weight="300" dx="14">Wilson</tspan><tspan font-weight="300" fill="#0969da">_<animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.2s" repeatCount="indefinite"/></tspan></text>
+
+  <text x="2" y="122" font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="12.5" letter-spacing="2.6" fill="#59636e">AI ENGINEERING · LLM AGENTS · SYSTEMS</text>
+  <text x="2" y="148" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif" font-size="14" letter-spacing="0.3" fill="#59636e">Epitech Lille · Class of 2027</text>
+
+  <line x1="2" y1="176" x2="878" y2="176" stroke="#d1d9e0" stroke-width="1"/>
+  <line x1="2" y1="176" x2="62" y2="176" stroke="#0969da" stroke-width="2"/>
+
+  <g fill="none" stroke="#59636e" stroke-width="1.2" stroke-linecap="round">
+    <path d="M 776.6 44.2 A 50 50 0 0 1 810.7 103.2" marker-end="url(#arrow)"/>
+    <path d="M 796.1 128.6 A 50 50 0 0 1 727.9 128.6" marker-end="url(#arrow)"/>
+    <path d="M 713.3 103.2 A 50 50 0 0 1 747.4 44.2" marker-end="url(#arrow)"/>
+  </g>
+  <circle cx="762.0" cy="42.0" r="5.5" fill="#0969da"/>
+  <circle cx="805.3" cy="117.0" r="5" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <circle cx="718.7" cy="117.0" r="5" fill="none" stroke="#1f2328" stroke-width="1.4"/>
+  <g font-family="ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace" font-size="10.5" fill="#59636e" letter-spacing="0.5">
+    <text x="774.0" y="40.0">model</text>
+    <text x="817.3" y="121.0">tools</text>
+    <text x="706.7" y="121.0" text-anchor="end">verify</text>
+  </g>
+</svg>

@@ -1,15 +1,11 @@
-<h1 align="center">Gabin Wilson</h1>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg">
+  <img src="assets/header-light.svg" width="100%" alt="Gabin Wilson — AI engineering student at Epitech Lille, class of 2027">
+</picture>
 
-<p align="center">
-  AI-focused software engineering student at <b>Epitech Lille</b> (class of 2027).<br>
-  I build LLM agents and train models without hiding behind frameworks,<br>
-  and I have spent two internships building AI tools for a company.
-</p>
+I build LLM agents and train models without hiding behind frameworks, and I have spent two internships building AI tools for a company.
 
-<p align="center">
-  <a href="mailto:gabin.wilson.pro@gmail.com"><img src="https://img.shields.io/badge/Email-gabin.wilson.pro%40gmail.com-2f81f7?style=flat-square" alt="Email"></a>
-  <a href="https://www.linkedin.com/in/gabin-wilson-1279aa34b"><img src="https://img.shields.io/badge/LinkedIn-Gabin_Wilson-0a66c2?style=flat-square" alt="LinkedIn"></a>
-</p>
+[gabin.wilson.pro@gmail.com](mailto:gabin.wilson.pro@gmail.com) · [LinkedIn](https://www.linkedin.com/in/gabin-wilson-1279aa34b)
 
 > [!NOTE]
 > **Looking for a full-time internship, March 29 → end of July 2027** — AI engineering, in Lille, Paris or remote.
