@@ -37,7 +37,7 @@ I build AI software from the inside out: agent loops, model clients and context 
   <tr>
     <td width="50%" valign="top">
       <a href="https://github.com/Gabin-Wilson/zappy">
-        <img src="assets/zappy.gif" width="100%" alt="A Zappy game in progress: two teams of bots spread across the map and level up">
+        <img src="assets/zappy-game.gif" width="100%" alt="A Zappy game in progress: two teams of bots spread across the map and level up">
       </a>
       <br>
       <b><a href="https://github.com/Gabin-Wilson/zappy">Zappy</a></b> · networked AI game
